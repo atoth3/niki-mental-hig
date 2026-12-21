@@ -262,7 +262,13 @@
   },
   "contact": {
     "title": "Beszélgessünk",
-    "text": "[TODO] Rövid, hívogató szöveg a kapcsolatfelvételhez.",
+    "paragraphs": [
+      "Vannak élethelyzetek, amikor jólesne, ha valaki igazán meghallgatna. Ahol nem kell erősnek mutatnod magad, ahol kimondhatod azt is, amit mások előtt nehéz, és ahol ítélkezés nélkül figyelnek rád.",
+      "Ha úgy érzed, elakadtál, veszteség ért, vagy egyszerűen csak szeretnél egy kis időt és teret adni önmagadnak, szeretettel várlak egyéni segítő beszélgetésre vagy az induló gyászcsoportunkba.",
+      "Nem kell megvárnod, amíg minden túl nehézzé válik. Néha már egy beszélgetés is elindíthat valamit."
+    ],
+    "closing": "Tedd meg az első lépést, írj nekem bizalommal!",
+    "tagline": "Tér a léleknek, lendület az élethez.",
     "call": "Hívás",
     "email": "E-mail",
     "book": "Időpontfoglalás"

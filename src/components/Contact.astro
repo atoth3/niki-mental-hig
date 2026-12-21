@@ -19,13 +19,17 @@ const photo = imagesIn('contact')[0]?.src;
     )}
     <div class:list={[photo && 'text-center md:text-left']}>
     <h2 class:list={['h2 max-w-2xl', !photo && 'mx-auto']}>{site.contact.title}</h2>
-    <p class:list={['mt-4 max-w-xl text-white/75', photo ? 'mx-auto md:mx-0' : 'mx-auto']}>{site.contact.text}</p>
+    {site.contact.paragraphs.map((t) => (
+      <p class:list={['mt-4 max-w-xl text-white/75', photo ? 'mx-auto md:mx-0' : 'mx-auto']}>{t}</p>
+    ))}
+    {site.contact.closing && <p class:list={['mt-6 max-w-xl text-lg font-semibold', photo ? 'mx-auto md:mx-0' : 'mx-auto']}>{site.contact.closing}</p>}
     <div class:list={['mt-10 flex flex-col items-center gap-3 sm:flex-row', photo ? 'justify-center md:justify-start' : 'justify-center']}>
       {settings.bookingUrl && <a href={settings.bookingUrl} class="btn-primary text-base">{site.contact.book}</a>}
       {settings.phone && <a href={`tel:${settings.phone.replace(/\s/g, '')}`} class="btn-light text-base">{site.contact.call}: {settings.phone}</a>}
-      {settings.email && <a href={`mailto:${settings.email}`} class="btn border border-white/30 text-base hover:border-white">{settings.email}</a>}
+      {settings.email && <a href={`mailto:${settings.email}`} class="btn-primary text-base">📩 {settings.email}</a>}
       {!settings.phone && !settings.email && !settings.bookingUrl && <p class="text-white/50">[TODO] phone / email</p>}
     </div>
+    {site.contact.tagline && <p class="mt-8 font-display text-xl italic text-white/80">{site.contact.tagline}</p>}
     {socials.length > 0 && (
       <div class:list={['mt-8 flex gap-6 text-sm text-white/70', photo ? 'justify-center md:justify-start' : 'justify-center']}>
         {socials.map(([label, url]) => <a href={url} class="hover:text-white" rel="noopener">{label}</a>)}

@@ -262,7 +262,13 @@
   },
   "contact": {
     "title": "Let's talk",
-    "text": "[TODO] Short, inviting text for getting in touch.",
+    "paragraphs": [
+      "There are times in life when it would feel good to have someone truly listen. Somewhere you don't have to appear strong, where you can say even what is hard to say in front of others, and where you are listened to without judgement.",
+      "If you feel stuck, if you have suffered a loss, or if you simply want to give yourself a little time and space, I warmly welcome you to an individual supportive conversation or to our upcoming grief support group.",
+      "You don't have to wait until everything becomes too hard. Sometimes a single conversation can set something in motion."
+    ],
+    "closing": "Take the first step – write to me with confidence!",
+    "tagline": "Space for the soul, momentum for life.",
     "call": "Call",
     "email": "Email",
     "book": "Book a session"
