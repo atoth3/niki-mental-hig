@@ -63,9 +63,9 @@
       },
       {
         "title": "Supportive conversations",
-        "text": "",
-        "link": "#contact",
-        "linkLabel": "Write to me"
+        "text": "I currently hold supportive conversations online.",
+        "link": "#conversation",
+        "linkLabel": "Details"
       }
     ],
     "groups": {
@@ -239,6 +239,17 @@
           ]
         }
       ]
+    },
+    "conversation": {
+      "title": "Supportive conversations",
+      "badge": "Online",
+      "paragraphs": [
+        "I currently hold supportive conversations online. I warmly welcome anyone who is going through a difficult time, feels stuck, or simply longs for a little guidance and support.",
+        "In our conversations I work with a variety of creative and self-awareness tools that can help you understand your feelings, discover your inner resources and move forward.",
+        "I believe that sometimes a single supportive conversation can start something new within us."
+      ],
+      "cta": "Write to me",
+      "ctaLink": "#contact"
     }
   },
   "process": {

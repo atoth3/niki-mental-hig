@@ -63,9 +63,9 @@
       },
       {
         "title": "Segítő beszélgetés",
-        "text": "",
-        "link": "#contact",
-        "linkLabel": "Írj nekem"
+        "text": "A segítő beszélgetéseket jelenleg online formában tartom.",
+        "link": "#conversation",
+        "linkLabel": "Részletek"
       }
     ],
     "groups": {
@@ -239,6 +239,17 @@
           ]
         }
       ]
+    },
+    "conversation": {
+      "title": "Segítő beszélgetés",
+      "badge": "Online",
+      "paragraphs": [
+        "A segítő beszélgetéseket jelenleg online formában tartom. Szeretettel várom azokat, akik nehezebb élethelyzetben vannak, elakadást élnek meg, vagy egyszerűen csak egy kis iránymutatásra, támogatásra vágynak.",
+        "A beszélgetések során változatos, kreatív és önismereti eszközökkel dolgozom, amelyek segíthetnek az érzések megértésében, a belső erőforrások felfedezésében és a továbblépésben.",
+        "Hiszem, hogy néha már egy támogató beszélgetés is elindíthat bennünk valami újat."
+      ],
+      "cta": "Írj nekem",
+      "ctaLink": "#contact"
     }
   },
   "process": {
