@@ -67,7 +67,7 @@
           "image": "groups/01-gyaszcsoport-2027-januar.jpg",
           "video": "/videos/gyaszcsoport.mp4",
           "videoPoster": "/videos/gyaszcsoport-poster.jpg",
-          "facebookUrl": "",
+          "facebookUrl": "https://www.facebook.com/events/1033311136498588/",
           "imageAlt": "Online grief support group – 21 January",
           "badge": "Online · starts 21 January 2027",
           "title": "Online grief support group",
@@ -115,7 +115,11 @@
           ],
           "videoTitle": "A few words about the group",
           "cta": "Register",
-          "facebookLabel": "Facebook event"
+          "facebookLabel": "Facebook event",
+          "ctaLink": "#about",
+          "applyEmail": "leleklendulet@gmail.com",
+          "applyBefore": "To register, please email ",
+          "applyAfter": "."
         }
       ]
     }

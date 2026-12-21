@@ -10,7 +10,8 @@ type Detail = { icon: string; label: string; text: string };
 type Group = {
   id: string; image?: string; imageAlt?: string; video?: string; videoPoster?: string; videoTitle?: string;
   facebookUrl?: string; facebookLabel?: string; badge?: string; title: string; intro: string;
-  details: Detail[]; notes: string[]; leadersTitle?: string; leaders: string[]; cta?: string;
+  details: Detail[]; notes: string[]; leadersTitle?: string; leaders: string[]; cta?: string; ctaLink?: string;
+  applyEmail?: string; applyBefore?: string; applyAfter?: string;
 };
 const items = site.services.items as Service[];
 const groups = ((site.services as any).groups ?? { title: '', items: [] }) as { title: string; items: Group[] };
@@ -70,8 +71,13 @@ const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
                       </ul>
                     </div>
                   )}
-                  <div class="mt-8 flex flex-wrap gap-3">
-                    {g.cta && <a href={ctaHref} class="btn-primary">{g.cta}</a>}
+                  {g.applyEmail && (
+                    <p class="mt-8 font-semibold">
+                      {g.applyBefore}<a href={`mailto:${g.applyEmail}`} class="text-accent underline underline-offset-4 hover:text-accent-dark">{g.applyEmail}</a>{g.applyAfter?.startsWith('.') ? '' : ' '}{g.applyAfter}
+                    </p>
+                  )}
+                  <div class="mt-6 flex flex-wrap gap-3">
+                    {g.cta && <a href={g.ctaLink ?? ctaHref} class="btn-primary">{g.cta}</a>}
                     {g.facebookUrl && (
                       <a href={g.facebookUrl} target="_blank" rel="noopener" class="btn-outline">{g.facebookLabel} ↗</a>
                     )}

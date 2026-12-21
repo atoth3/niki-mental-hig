@@ -67,7 +67,7 @@
           "image": "groups/01-gyaszcsoport-2027-januar.jpg",
           "video": "/videos/gyaszcsoport.mp4",
           "videoPoster": "/videos/gyaszcsoport-poster.jpg",
-          "facebookUrl": "",
+          "facebookUrl": "https://www.facebook.com/events/1033311136498588/",
           "imageAlt": "Online gyászcsoport – január 21.",
           "badge": "Online · indul 2027. január 21.",
           "title": "Online gyászcsoport",
@@ -115,7 +115,11 @@
           ],
           "videoTitle": "Néhány szó a csoportról",
           "cta": "Jelentkezem",
-          "facebookLabel": "Facebook-esemény"
+          "facebookLabel": "Facebook-esemény",
+          "ctaLink": "#about",
+          "applyEmail": "leleklendulet@gmail.com",
+          "applyBefore": "Jelentkezni a ",
+          "applyAfter": "e-mail-címen lehet."
         }
       ]
     }
