@@ -3,7 +3,13 @@
     "title": "Tóth Nikol – mentálhigiénés szakember",
     "description": "[TODO] Egymondatos bemutatkozás a keresőknek és megosztáshoz."
   },
-  "nav": { "about": "Rólam", "services": "Miben segítek", "process": "Hogyan dolgozom", "testimonials": "Vélemények", "contact": "Kapcsolat" },
+  "nav": {
+    "about": "Rólam",
+    "services": "Miben segítek",
+    "process": "Hogyan dolgozom",
+    "testimonials": "Vélemények",
+    "contact": "Kapcsolat"
+  },
   "hero": {
     "eyebrow": "Mentálhigiéné · Gyászkísérés · Mediáció",
     "title": "Szívvel, figyelemmel, melletted",
@@ -20,26 +26,115 @@
       "2021-ben elvégeztem a Metropolitan Egyetem mediátor képzését, 2024-ben a Budapesti Gazdasági Egyetemen a mentálhigiénés szakember képzést, 2026-ban pedig a Napfogyatkozás Egyesület gyászkísérő tanfolyamát."
     ],
     "facts": [
-      { "value": "2021", "label": "Mediátor – Metropolitan Egyetem" },
-      { "value": "2024", "label": "Mentálhigiénés szakember – Budapesti Gazdasági Egyetem" },
-      { "value": "2026", "label": "Gyászkísérő – Napfogyatkozás Egyesület" }
+      {
+        "value": "2021",
+        "label": "Mediátor – Metropolitan Egyetem"
+      },
+      {
+        "value": "2024",
+        "label": "Mentálhigiénés szakember – Budapesti Gazdasági Egyetem"
+      },
+      {
+        "value": "2026",
+        "label": "Gyászkísérő – Napfogyatkozás Egyesület"
+      }
     ]
   },
   "services": {
     "title": "Miben segítek",
     "intro": "[TODO] Rövid bevezető.",
     "items": [
-      { "title": "[TODO] Szolgáltatás 1", "text": "[TODO] Rövid leírás." },
-      { "title": "[TODO] Szolgáltatás 2", "text": "[TODO] Rövid leírás." },
-      { "title": "[TODO] Szolgáltatás 3", "text": "[TODO] Rövid leírás." }
-    ]
+      {
+        "title": "Gyászcsoportok",
+        "text": "Kis létszámú, online gyászfeldolgozó csoport azoknak, akik halálesethez kapcsolódó veszteséget élnek meg.",
+        "link": "#groups",
+        "linkLabel": "Részletek"
+      },
+      {
+        "title": "[TODO] Szolgáltatás 2",
+        "text": "[TODO] Rövid leírás."
+      },
+      {
+        "title": "[TODO] Szolgáltatás 3",
+        "text": "[TODO] Rövid leírás."
+      }
+    ],
+    "groups": {
+      "title": "Gyászcsoportok",
+      "items": [
+        {
+          "id": "gyaszcsoport-2027-januar",
+          "image": "groups/01-gyaszcsoport-2027-januar.jpg",
+          "video": "/videos/gyaszcsoport.mp4",
+          "videoPoster": "/videos/gyaszcsoport-poster.jpg",
+          "facebookUrl": "",
+          "imageAlt": "Online gyászcsoport – január 21.",
+          "badge": "Online · indul 2027. január 21.",
+          "title": "Online gyászcsoport",
+          "intro": "Szeretettel várjuk mindazokat, akik halálesethez kapcsolódó veszteségük feldolgozásához keresnek támogatást.",
+          "details": [
+            {
+              "icon": "📍",
+              "label": "Helyszín",
+              "text": "Online (Teams-link a jelentkezést követően). Fontos, hogy stabil internetkapcsolattal rendelkezz, és nyugodt légkört tudj magadnak biztosítani az alkalmakra."
+            },
+            {
+              "icon": "🗓️",
+              "label": "Első alkalom",
+              "text": "2027. január 21."
+            },
+            {
+              "icon": "🕡",
+              "label": "Időpont",
+              "text": "Kéthetente, csütörtökönként 18:00–20:00 óra között"
+            },
+            {
+              "icon": "🔁",
+              "label": "Időtartam",
+              "text": "10 alkalom"
+            },
+            {
+              "icon": "💛",
+              "label": "Részvételi díj",
+              "text": "5000 Ft / alkalom"
+            },
+            {
+              "icon": "👥",
+              "label": "Létszám",
+              "text": "Maximum 6 fő"
+            }
+          ],
+          "notes": [
+            "A csoportban való részvételt megelőzi egy kb. 10–15 perces online beszélgetés velünk. Ennek során lehetőség nyílik arra, hogy röviden beszéljünk a veszteségélményről, bemutassuk a csoport működését, valamint közösen átgondoljuk, hogy ez a csoport megfelelő támogatási forma lehet-e az adott élethelyzetben.",
+            "A csoport a 2. alkalomig nyitott, ezt követően új tagok már nem tudnak csatlakozni."
+          ],
+          "leadersTitle": "A csoportot vezetik",
+          "leaders": [
+            "Horváth Orsolya – gyászkísérő, life coach",
+            "Tóth Nikol – gyászcsoportvezető, munkahelyi mentálhigiénés szakember"
+          ],
+          "videoTitle": "Néhány szó a csoportról",
+          "cta": "Jelentkezem",
+          "facebookLabel": "Facebook-esemény"
+        }
+      ]
+    }
   },
   "process": {
     "title": "Hogyan dolgozom",
     "steps": [
-      { "title": "Első kapcsolat", "text": "[TODO] Rövid leírás." },
-      { "title": "Megismerkedés", "text": "[TODO] Rövid leírás." },
-      { "title": "Közös munka", "text": "[TODO] Rövid leírás." }
+      {
+        "title": "Első kapcsolat",
+        "text": "[TODO] Rövid leírás."
+      },
+      {
+        "title": "Megismerkedés",
+        "text": "[TODO] Rövid leírás."
+      },
+      {
+        "title": "Közös munka",
+        "text": "[TODO] Rövid leírás."
+      }
     ]
   },
   "testimonials": {

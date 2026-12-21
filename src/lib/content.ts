@@ -32,3 +32,8 @@ export function imagesIn(...folders: string[]) {
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([p, m]) => ({ path: p.slice(PREFIX.length), src: m.default }));
 }
+
+/** One image by its path relative to src/assets/images (e.g. "groups/01-x.jpg"). */
+export function imageAt(path: string) {
+  return all[PREFIX + path]?.default;
+}

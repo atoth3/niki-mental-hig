@@ -3,7 +3,13 @@
     "title": "Nikol Tóth – mental health professional",
     "description": "[TODO] One-sentence introduction for search engines and sharing."
   },
-  "nav": { "about": "About", "services": "How I help", "process": "How I work", "testimonials": "Testimonials", "contact": "Contact" },
+  "nav": {
+    "about": "About",
+    "services": "How I help",
+    "process": "How I work",
+    "testimonials": "Testimonials",
+    "contact": "Contact"
+  },
   "hero": {
     "eyebrow": "Mental wellbeing · Grief support · Mediation",
     "title": "With heart, with care, beside you",
@@ -20,26 +26,115 @@
       "In 2021 I completed the mediator training at Budapest Metropolitan University, in 2024 the mental health professional programme at Budapest Business University, and in 2026 the grief companion course of the Napfogyatkozás Association."
     ],
     "facts": [
-      { "value": "2021", "label": "Mediator – Budapest Metropolitan University" },
-      { "value": "2024", "label": "Mental health professional – Budapest Business University" },
-      { "value": "2026", "label": "Grief companion – Napfogyatkozás Association" }
+      {
+        "value": "2021",
+        "label": "Mediator – Budapest Metropolitan University"
+      },
+      {
+        "value": "2024",
+        "label": "Mental health professional – Budapest Business University"
+      },
+      {
+        "value": "2026",
+        "label": "Grief companion – Napfogyatkozás Association"
+      }
     ]
   },
   "services": {
     "title": "How I help",
     "intro": "[TODO] Short introduction.",
     "items": [
-      { "title": "[TODO] Service 1", "text": "[TODO] Short description." },
-      { "title": "[TODO] Service 2", "text": "[TODO] Short description." },
-      { "title": "[TODO] Service 3", "text": "[TODO] Short description." }
-    ]
+      {
+        "title": "Grief support groups",
+        "text": "Small online groups for people coping with the loss of a loved one.",
+        "link": "#groups",
+        "linkLabel": "Details"
+      },
+      {
+        "title": "[TODO] Service 2",
+        "text": "[TODO] Short description."
+      },
+      {
+        "title": "[TODO] Service 3",
+        "text": "[TODO] Short description."
+      }
+    ],
+    "groups": {
+      "title": "Grief support groups",
+      "items": [
+        {
+          "id": "gyaszcsoport-2027-januar",
+          "image": "groups/01-gyaszcsoport-2027-januar.jpg",
+          "video": "/videos/gyaszcsoport.mp4",
+          "videoPoster": "/videos/gyaszcsoport-poster.jpg",
+          "facebookUrl": "",
+          "imageAlt": "Online grief support group – 21 January",
+          "badge": "Online · starts 21 January 2027",
+          "title": "Online grief support group",
+          "intro": "We warmly welcome everyone who is looking for support in coming to terms with the loss of a loved one.",
+          "details": [
+            {
+              "icon": "📍",
+              "label": "Where",
+              "text": "Online (Teams link sent after registration). Please make sure you have a stable internet connection and a quiet, undisturbed space for the sessions."
+            },
+            {
+              "icon": "🗓️",
+              "label": "First session",
+              "text": "21 January 2027"
+            },
+            {
+              "icon": "🕡",
+              "label": "When",
+              "text": "Every other Thursday, 18:00–20:00"
+            },
+            {
+              "icon": "🔁",
+              "label": "Length",
+              "text": "10 sessions"
+            },
+            {
+              "icon": "💛",
+              "label": "Fee",
+              "text": "HUF 5,000 / session"
+            },
+            {
+              "icon": "👥",
+              "label": "Group size",
+              "text": "Maximum 6 people"
+            }
+          ],
+          "notes": [
+            "Joining the group starts with a short online conversation with us (about 10–15 minutes). It gives us a chance to talk briefly about your loss, explain how the group works, and think together about whether this group is the right kind of support for your situation.",
+            "The group is open until the 2nd session; after that, new members can no longer join."
+          ],
+          "leadersTitle": "The group is led by",
+          "leaders": [
+            "Orsolya Horváth – grief companion, life coach",
+            "Nikol Tóth – grief group facilitator, workplace mental health professional"
+          ],
+          "videoTitle": "A few words about the group",
+          "cta": "Register",
+          "facebookLabel": "Facebook event"
+        }
+      ]
+    }
   },
   "process": {
     "title": "How I work",
     "steps": [
-      { "title": "First contact", "text": "[TODO] Short description." },
-      { "title": "Getting to know each other", "text": "[TODO] Short description." },
-      { "title": "Working together", "text": "[TODO] Short description." }
+      {
+        "title": "First contact",
+        "text": "[TODO] Short description."
+      },
+      {
+        "title": "Getting to know each other",
+        "text": "[TODO] Short description."
+      },
+      {
+        "title": "Working together",
+        "text": "[TODO] Short description."
+      }
     ]
   },
   "testimonials": {
