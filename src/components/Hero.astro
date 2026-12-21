@@ -21,13 +21,13 @@ const logo = imageAt('brand/leleklendulet-logo.webp') ?? imageAt('brand/logo.web
       </div>
     </div>
     {photo ? (
-      <div class="relative mx-auto w-full max-w-md pb-10 sm:pb-12">
+      <div class="relative mx-auto w-full max-w-md pb-14 sm:pb-16">
         <div class="aspect-[4/5] w-full overflow-hidden rounded-[2.5rem] bg-cream-200">
           <Image src={photo} alt={settings.name} widths={[480, 800, 1200]} sizes="(min-width: 768px) 28rem, 100vw" loading="eager" fetchpriority="high" class="h-full w-full object-cover object-top" />
         </div>
         {logo && (
-          <div class="absolute bottom-0 left-1/2 w-[60%] -translate-x-1/2 rounded-3xl bg-white px-4 py-3 shadow-lg ring-1 ring-cream-200 md:left-0 md:-translate-x-8">
-            <Image src={logo} alt="LélekLendület – by Tóth Nikol" widths={[320, 640]} sizes="18rem" loading="eager" class="w-full" />
+          <div class="absolute bottom-0 left-1/2 w-[85%] -translate-x-1/2 rounded-3xl bg-white px-5 py-4 shadow-lg ring-1 ring-cream-200 md:left-0 md:-translate-x-8">
+            <Image src={logo} alt="LélekLendület – by Tóth Nikol" widths={[400, 800]} sizes="24rem" loading="eager" class="w-full" />
           </div>
         )}
       </div>
