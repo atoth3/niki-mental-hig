@@ -3,7 +3,7 @@ import { Image } from 'astro:assets';
 import { getContent, imageAt, imagesIn, type Lang } from '../lib/content';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const { site } = getContent(lang);
+const { site, settings } = getContent(lang);
 // Optional image on the right: first file in src/assets/images/hero/. Without one, a soft placeholder shape is shown.
 const photo = imagesIn('hero')[0]?.src;
 // Without a hero photo, the LélekLendület logo (fallback: header logo) is shown large in the frame.
@@ -21,8 +21,15 @@ const logo = imageAt('brand/leleklendulet-logo.webp') ?? imageAt('brand/logo.web
       </div>
     </div>
     {photo ? (
-      <div class="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[2.5rem] bg-cream-200">
-        <Image src={photo} alt="" widths={[480, 800, 1200]} sizes="(min-width: 768px) 28rem, 100vw" loading="eager" fetchpriority="high" class="h-full w-full object-cover" />
+      <div class="relative mx-auto w-full max-w-md pb-10 sm:pb-12">
+        <div class="aspect-[4/5] w-full overflow-hidden rounded-[2.5rem] bg-cream-200">
+          <Image src={photo} alt={settings.name} widths={[480, 800, 1200]} sizes="(min-width: 768px) 28rem, 100vw" loading="eager" fetchpriority="high" class="h-full w-full object-cover object-top" />
+        </div>
+        {logo && (
+          <div class="absolute bottom-0 left-1/2 w-[60%] -translate-x-1/2 rounded-3xl bg-white px-4 py-3 shadow-lg ring-1 ring-cream-200 md:left-0 md:-translate-x-8">
+            <Image src={logo} alt="LélekLendület – by Tóth Nikol" widths={[320, 640]} sizes="18rem" loading="eager" class="w-full" />
+          </div>
+        )}
       </div>
     ) : (
       <div class="mx-auto grid aspect-square w-full max-w-md place-items-center rounded-[2.5rem] bg-white p-6 shadow-sm ring-1 ring-cream-200 sm:p-8">
