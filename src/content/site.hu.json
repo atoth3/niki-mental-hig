@@ -62,8 +62,10 @@
         "linkLabel": "Olvasom"
       },
       {
-        "title": "[TODO] Szolgáltatás 3",
-        "text": "[TODO] Rövid leírás."
+        "title": "Segítő beszélgetés",
+        "text": "",
+        "link": "#contact",
+        "linkLabel": "Írj nekem"
       }
     ],
     "groups": {
@@ -244,15 +246,15 @@
     "steps": [
       {
         "title": "Első kapcsolat",
-        "text": "[TODO] Rövid leírás."
+        "text": ""
       },
       {
         "title": "Megismerkedés",
-        "text": "[TODO] Rövid leírás."
+        "text": ""
       },
       {
         "title": "Közös munka",
-        "text": "[TODO] Rövid leírás."
+        "text": ""
       }
     ]
   },

@@ -62,8 +62,10 @@
         "linkLabel": "Read"
       },
       {
-        "title": "[TODO] Service 3",
-        "text": "[TODO] Short description."
+        "title": "Supportive conversations",
+        "text": "",
+        "link": "#contact",
+        "linkLabel": "Write to me"
       }
     ],
     "groups": {
@@ -244,15 +246,15 @@
     "steps": [
       {
         "title": "First contact",
-        "text": "[TODO] Short description."
+        "text": ""
       },
       {
         "title": "Getting to know each other",
-        "text": "[TODO] Short description."
+        "text": ""
       },
       {
         "title": "Working together",
-        "text": "[TODO] Short description."
+        "text": ""
       }
     ]
   },

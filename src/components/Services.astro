@@ -31,7 +31,7 @@ const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
       {items.map((s) => (
         <div class="flex flex-col rounded-3xl bg-cream-50 p-8">
           <h3 class="font-display text-2xl font-medium">{s.title}</h3>
-          <p class="mt-3 text-muted">{s.text}</p>
+          {s.text && <p class="mt-3 text-muted">{s.text}</p>}
           {s.link && (
             <a href={s.link} class="mt-auto pt-5 text-sm font-semibold text-accent hover:text-accent-dark">
               {s.linkLabel} →

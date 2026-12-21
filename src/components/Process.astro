@@ -22,7 +22,7 @@ const photo = imagesIn('process')[0]?.src;
             <div class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-accent font-display text-xl text-white">{i + 1}</div>
             <div>
               <h3 class:list={['font-display text-xl font-medium', photo ? 'mt-2' : 'mt-5']}>{s.title}</h3>
-              <p class="mt-2 text-muted">{s.text}</p>
+              {s.text && <p class="mt-2 text-muted">{s.text}</p>}
             </div>
           </li>
         ))}
