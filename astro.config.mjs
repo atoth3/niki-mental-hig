@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   // Live URL. Change this when the custom domain is connected.
-  site: 'https://niki-mental-hig.adam2toth.workers.dev',
+  site: 'https://leleklendulet.hu',
   i18n: {
     defaultLocale: 'hu',
     locales: ['hu', 'en'],
