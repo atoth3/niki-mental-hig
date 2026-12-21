@@ -15,7 +15,9 @@ type Group = {
 };
 const items = site.services.items as Service[];
 const groups = ((site.services as any).groups ?? { title: '', items: [] }) as { title: string; items: Group[] };
-type Article = { id: string; image?: string; imageAlt?: string; badge?: string; title: string; paragraphs: string[] };
+// A paragraph is plain text, { "heading": "..." } for a subheading, or { "list": [...] } for bullet points.
+type Block = string | { heading: string } | { list: string[] };
+type Article = { id: string; image?: string; imageAlt?: string; badge?: string; title: string; paragraphs: Block[]; author?: string };
 const articles = ((site.services as any).articles ?? { title: '', items: [] }) as {
   title: string; readMore: string; readLess: string; items: Article[];
 };
@@ -117,7 +119,7 @@ const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
               <div>
                 {a.badge && <p class="eyebrow">{a.badge}</p>}
                 <h4 class="mt-3 font-display text-2xl font-medium sm:text-3xl">{a.title}</h4>
-                {first && <p class="mt-5 text-lg">{first}</p>}
+                {typeof first === 'string' && <p class="mt-5 text-lg">{first}</p>}
                 {rest.length > 0 && (
                   <details class="group mt-4">
                     <summary class="inline-flex cursor-pointer list-none items-center gap-2 text-sm font-semibold text-accent hover:text-accent-dark [&::-webkit-details-marker]:hidden">
@@ -125,7 +127,12 @@ const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
                       <span class="hidden group-open:inline">{articles.readLess} ↑</span>
                     </summary>
                     <div class="mt-4 space-y-4 text-muted">
-                      {rest.map((p) => <p>{p}</p>)}
+                      {rest.map((p) =>
+                        typeof p === 'string' ? <p>{p}</p>
+                        : 'heading' in p ? <h5 class="!mt-8 font-display text-xl font-medium text-ink">{p.heading}</h5>
+                        : <ul class="list-disc space-y-1 pl-6">{p.list.map((li) => <li>{li}</li>)}</ul>
+                      )}
+                      {a.author && <p class="!mt-8 italic">{a.author}</p>}
                     </div>
                   </details>
                 )}
