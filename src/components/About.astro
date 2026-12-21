@@ -5,22 +5,25 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { site, settings } = getContent(lang);
 const portrait = imagesIn('portrait')[0]?.src;
-// Small photo montage under the portrait: every image in src/assets/images/about/ (sorted by name, max 3).
+// Optional round portrait (first file in portrait/; hidden if empty).
+// Small photo montage under the name: every image in src/assets/images/about/ (sorted by name, max 3).
 const photos = imagesIn('about').slice(0, 3);
 const photosAlt = ((site.about as any).photosAlt ?? []) as string[];
 ---
 <section id="about" class="section">
   <div class="container-x grid items-center gap-12 md:grid-cols-[2fr_3fr]">
     <figure class="mx-auto w-full max-w-sm text-center">
-      <div class="aspect-square w-full overflow-hidden rounded-full bg-cream-200">
-        {portrait && <Image src={portrait} alt={site.about.name} widths={[400, 800]} sizes="24rem" class="h-full w-full object-cover" />}
-      </div>
-      <figcaption class="mt-6">
+      {portrait && (
+        <div class="mb-6 aspect-square w-full overflow-hidden rounded-full bg-cream-200">
+          <Image src={portrait} alt={site.about.name} widths={[400, 800]} sizes="24rem" class="h-full w-full object-cover" />
+        </div>
+      )}
+      <figcaption>
         <div class="font-display text-2xl font-medium">{site.about.name}</div>
         <div class="mt-1 text-sm text-muted">{site.about.role}</div>
       </figcaption>
       {photos.length > 0 && (
-        <div class="mt-8 grid grid-cols-3 gap-3">
+        <div class:list={['grid grid-cols-3 gap-3', portrait ? 'mt-8' : 'mt-10']}>
           {photos.map((ph, i) => (
             <Image src={ph.src} alt={photosAlt[i] ?? site.about.name} widths={[200, 400]} sizes="8rem" loading="lazy"
               class:list={['aspect-[3/4] w-full rounded-2xl object-cover shadow-sm ring-4 ring-white', i === 1 ? '-translate-y-3' : 'rotate-[-2deg]', i === 2 && 'rotate-[2deg]']} />

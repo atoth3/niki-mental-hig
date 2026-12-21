@@ -52,7 +52,7 @@ Rules:
 
 ## Images
 - `hero/` – optional photo on the right side of the top section (first file by name). Empty → soft colour placeholder.
-- `portrait/` – portrait in the "About" section (first file by name). Also the social-share image if `hero/` is empty.
+- `portrait/` – optional round portrait in the "About" section (first file by name; hidden if empty). Also the social-share image if `hero/` is empty.
 - `brand/logo.webp` – logo in the header (transparent; replace the file to change it). Logo green is about #627030.
 - `about/` – small photo montage under the portrait in "Rólam" (up to 3, sorted by name; alt texts: `about.photosAlt`).
 - `process/` – photo next to the "Hogyan dolgozom" steps (first file by name; hidden if empty → steps in 3 columns).
