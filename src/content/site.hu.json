@@ -23,11 +23,10 @@
     "role": "mentálhigiénés szakember, gyászcsoport-kísérő, mediátor",
     "paragraphs": [
       "Tóth Nikol vagyok, három gyermek édesanyja, munkahelyi mentálhigiénés szakember és gyászcsoportvezető.",
-      "A gyász és a veszteségfeldolgozás témája személyes érintettségem miatt is különösen közel áll hozzám. Amikor elveszítettem egy számomra fontos családtagot, nekem is sokat jelentett volna, ha van mellettem valaki, aki megért, támogat és kísér ezen a nehéz úton.",
-      "Három gyermek édesanyjaként jól tudom, milyen nehéz a hétköznapi feladatok és a családról való gondoskodás mellett időt és teret találni a saját érzéseinknek, a gyászunknak. Hiszen az élet a veszteség után sem áll meg, miközben bennünk valami alapjaiban megváltozik.",
-      "A gyermekeimmel otthon töltött évek alatt sokat tanultam, képeztem magam, és egyre inkább megfogalmazódott bennem, hogy szeretnék másoknak is segíteni életük nehéz időszakaiban.",
-      "Szeretnék olyan elfogadó, biztonságos teret teremteni, ahol nem kell erősnek mutatnunk magunkat, ahol megélhetjük az érzéseinket, és ahol mindenki a saját tempójában haladhat.",
-      "Hiszem, hogy a gyász útját mindenkinek magának kell bejárnia, de ez nem jelenti azt, hogy egyedül kell végigmennie rajta.",
+      "A gyász és a veszteségfeldolgozás témája személyesen is közel áll hozzám. Amikor elveszítettem egy számomra fontos családtagot, nekem is sokat jelentett volna, ha valaki mellettem áll és kísér ezen az úton. Három gyermek édesanyjaként azt is megtapasztaltam, milyen nehéz a hétköznapokban időt és teret találni a saját érzéseinknek, a gyásznak.",
+      "A gyermekeimmel otthon töltött évek alatt sokat tanultam, képeztem magam, és ma már szeretnék másoknak is segítséget nyújtani a nehezebb élethelyzetekben.",
+      "A lelki egyensúlyom megőrzésében fontos szerepet játszik a sport. Engem mentálisan is a mozgás tart frissen: szeretek síelni, rendszeresen járok edzőterembe, és lelkes görkorcsolyázó vagyok. Számomra a sport nemcsak fizikai aktivitás, hanem feltöltődés, kikapcsolódás és egy kis önmagamra fordított idő is.",
+      "Hiszek a testi és lelki jóllét szoros kapcsolatában, az önismeret erejében és abban, hogy életünk nehezebb időszakaiban nem kell feltétlenül egyedül megtalálnunk a továbblépéshez vezető utat.",
       "2021-ben elvégeztem a Metropolitan Egyetem mediátor képzését, 2024-ben a Budapesti Gazdasági Egyetemen a mentálhigiénés szakember képzést, 2026-ban pedig a Napfogyatkozás Egyesület gyászkísérő tanfolyamát."
     ],
     "facts": [
@@ -43,6 +42,11 @@
         "value": "2026",
         "label": "Gyászkísérő – Napfogyatkozás Egyesület"
       }
+    ],
+    "photosAlt": [
+      "Tóth Nikol biciklizés közben a Duna-parton",
+      "Tóth Nikol sífutás közben a havas erdőben",
+      "Tóth Nikol az edzőteremben"
     ]
   },
   "services": {
