@@ -51,8 +51,10 @@
         "linkLabel": "Részletek"
       },
       {
-        "title": "[TODO] Szolgáltatás 2",
-        "text": "[TODO] Rövid leírás."
+        "title": "Cikkeim",
+        "text": "Gondolataim a lélekről, a kapcsolatokról és az ünnepekről.",
+        "link": "#articles",
+        "linkLabel": "Olvasom"
       },
       {
         "title": "[TODO] Szolgáltatás 3",
@@ -120,6 +122,32 @@
           "applyEmail": "leleklendulet@gmail.com",
           "applyBefore": "Jelentkezni a ",
           "applyAfter": "e-mail-címen lehet."
+        }
+      ]
+    },
+    "articles": {
+      "title": "Cikkeim",
+      "readMore": "Tovább olvasom",
+      "readLess": "Bezárás",
+      "items": [
+        {
+          "id": "karacsony",
+          "image": "articles/01-karacsony.webp",
+          "imageAlt": "Mi lenne, ha idén elmaradna az ajándékozás karácsonykor?",
+          "badge": "Karácsony",
+          "title": "Mi lenne, ha idén elmaradna az ajándékozás karácsonykor?",
+          "paragraphs": [
+            "Nem a kisgyerekek ajándékozásáról írok, mert a gyermeki hit a legszebb a világon. Csak azon gondolkodtam el, hogy mi lenne, ha a karácsony fogalmából kivennénk ezt a szeletet? Mi történne?",
+            "Azt látom magam körül, hogy a felnőttek – akik sokszor szinte nem is ismerik egymást – csak azért visznek ajándékot, mert „úgy illik”. Mi lenne, ha ez nem lenne? Kevesebb lenne a szeretet? Szegényebb lenne az ünnep? Vagy éppen felszabadultabbak lennénk?",
+            "Már novemberben elkezdődik a hajsza. Sokan hosszú órákat töltünk azzal, hogy olyan embereknek keresünk ajándékot, akiknek valójában semmire sincs szükségük, mindenük megvan, ráadásként nem is igazán ismerjük őket, így nem is tudhatjuk, hogy igazán mire vágynának. Mégis vásárolunk…",
+            "De vajon mikor vált a szeretet kifejezése kötelességgé?",
+            "Az ajándékozás mögött gyakran a társadalmi elvárásoknak való megfelelés és a viszonzás kényszere áll. Ha kapunk, úgy érezzük, nekünk is adnunk kell, különben kellemetlen, és egyébként is, mit fognak gondolni… Így válhat egy kedves kis gesztus is megfelelési kényszerré, anyagi kényszerré.",
+            "Miközben mindannyian arra vágyunk, hogy a karácsony ünnepe meghitt és békés legyen, sokan még 23-án is a plázákban ténferegnek, kétségbeesve ajándékot kutatva. Egy szép sál, egy pár zokni, egy kedves gyertya vagy bögre. Őszintén: minek?",
+            "Természetesen az ajándékozás lehet a szeretet őszinte kifejezése is. Nem magával az ajándékkal van a baj, hanem azzal, amikor eltűnik mögüle a szabad választás öröme, és helyét átveszi a „kell” érzése – adott napra, adott időre. Nem az, hogy meglátok valamit, rágondolok és megveszem, hanem az, hogy 24-én annak a fa alatt kell lennie, bármi történjék is, akár találtam olyat, aminek örülne, akár nem.",
+            "Mi lenne, ha idén a felnőttek között elengednénk a kötelező ajándékozást? Ha tárgyak helyett időt, figyelmet és valódi jelenlétet adnánk egymásnak? Ha az ajándék egy közös kirándulás lenne? Egy közös sütisütés, egy kártyázás, vagy egy finom, közösen elköltött vacsora a kedvenc ételeinkkel?",
+            "Talán nem attól lesz kevésbé gazdag a karácsony, hogy kevesebb ajándék kerül a fa alá – hanem attól lenne gazdagabb, hogy több energiánk marad egymásra, és egymástól gazdagodnánk, nem az ajándékoktól.",
+            "Te mit éreznél, ha a családodban idén elmaradna az ajándékozás? Hiányérzetet vagy megkönnyebbülést?"
+          ]
         }
       ]
     }

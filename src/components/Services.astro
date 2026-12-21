@@ -15,6 +15,10 @@ type Group = {
 };
 const items = site.services.items as Service[];
 const groups = ((site.services as any).groups ?? { title: '', items: [] }) as { title: string; items: Group[] };
+type Article = { id: string; image?: string; imageAlt?: string; badge?: string; title: string; paragraphs: string[] };
+const articles = ((site.services as any).articles ?? { title: '', items: [] }) as {
+  title: string; readMore: string; readLess: string; items: Article[];
+};
 const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
 ---
 <section id="services" class="section bg-white">
@@ -91,6 +95,39 @@ const ctaHref = settings.email ? `mailto:${settings.email}` : '#contact';
                       <source src={g.video} type="video/mp4" />
                     </video>
                   </div>
+                )}
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    )}
+    {articles.items.length > 0 && (
+      <div id="articles" class="mt-20 scroll-mt-28">
+        <h3 class="font-display text-3xl font-medium tracking-tight sm:text-4xl">{articles.title}</h3>
+        {articles.items.map((a) => {
+          const img = a.image ? imageAt(a.image) : undefined;
+          const [first, ...rest] = a.paragraphs;
+          return (
+            <article id={a.id} class="mt-8 grid gap-8 overflow-hidden rounded-3xl bg-cream-50 p-6 sm:p-10 md:grid-cols-[minmax(0,360px)_1fr]">
+              {img && (
+                <Image src={img} alt={a.imageAlt ?? a.title} widths={[400, 720]} sizes="(min-width: 768px) 360px, 100vw"
+                  class="aspect-square w-full rounded-2xl object-cover" loading="lazy" />
+              )}
+              <div>
+                {a.badge && <p class="eyebrow">{a.badge}</p>}
+                <h4 class="mt-3 font-display text-2xl font-medium sm:text-3xl">{a.title}</h4>
+                {first && <p class="mt-5 text-lg">{first}</p>}
+                {rest.length > 0 && (
+                  <details class="group mt-4">
+                    <summary class="inline-flex cursor-pointer list-none items-center gap-2 text-sm font-semibold text-accent hover:text-accent-dark [&::-webkit-details-marker]:hidden">
+                      <span class="group-open:hidden">{articles.readMore} ↓</span>
+                      <span class="hidden group-open:inline">{articles.readLess} ↑</span>
+                    </summary>
+                    <div class="mt-4 space-y-4 text-muted">
+                      {rest.map((p) => <p>{p}</p>)}
+                    </div>
+                  </details>
                 )}
               </div>
             </article>

@@ -51,8 +51,10 @@
         "linkLabel": "Details"
       },
       {
-        "title": "[TODO] Service 2",
-        "text": "[TODO] Short description."
+        "title": "My articles",
+        "text": "My thoughts on the soul, relationships and the holidays.",
+        "link": "#articles",
+        "linkLabel": "Read"
       },
       {
         "title": "[TODO] Service 3",
@@ -120,6 +122,32 @@
           "applyEmail": "leleklendulet@gmail.com",
           "applyBefore": "To register, please email ",
           "applyAfter": "."
+        }
+      ]
+    },
+    "articles": {
+      "title": "My articles",
+      "readMore": "Read more",
+      "readLess": "Close",
+      "items": [
+        {
+          "id": "karacsony",
+          "image": "articles/01-karacsony.webp",
+          "imageAlt": "What if there were no gift-giving this Christmas?",
+          "badge": "Christmas",
+          "title": "What if there were no gift-giving this Christmas?",
+          "paragraphs": [
+            "I'm not writing about gifts for little children – a child's belief is the most beautiful thing in the world. I simply started wondering: what if we took this slice out of what Christmas means? What would happen?",
+            "All around me I see adults – often people who barely know each other – bringing gifts only because it's \"the done thing\". What if that didn't happen? Would there be less love? Would the holiday be poorer? Or would we feel freer?",
+            "The chase starts as early as November. Many of us spend long hours looking for presents for people who don't really need anything, who already have everything – and whom we don't really know, so we can't know what they would truly wish for. And still we buy…",
+            "So when did expressing love become an obligation?",
+            "Behind gift-giving there is often the pressure to meet social expectations and to give something back. If we receive, we feel we must give too – otherwise it's awkward, and what will people think… This is how a small, kind gesture can turn into a pressure to conform, and a financial burden.",
+            "While we all long for a warm and peaceful Christmas, many people are still wandering the shopping malls on the 23rd, desperately hunting for presents. A nice scarf, a pair of socks, a pretty candle or a mug. Honestly: what for?",
+            "Of course, giving can be a sincere expression of love. The problem isn't the gift itself – it's when the joy of free choice disappears behind it, replaced by a feeling of \"must\", by a set day and time. Not: I see something, I think of someone and I buy it – but: it has to be under the tree on the 24th, whatever happens, whether or not I found something they'd enjoy.",
+            "What if this year we let go of obligatory gift-giving between adults? What if, instead of things, we gave each other time, attention and real presence? What if the gift were a trip together? Baking cookies together, a game of cards, or a lovely dinner of our favourite dishes, shared together?",
+            "Perhaps Christmas wouldn't be any less rich with fewer presents under the tree – it might even be richer, because we would have more energy left for each other, and we would be enriched by each other, not by the gifts.",
+            "How would you feel if there were no gift-giving in your family this year? Would you miss it – or feel relieved?"
+          ]
         }
       ]
     }
