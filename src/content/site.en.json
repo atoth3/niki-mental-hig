@@ -249,7 +249,9 @@
         "I believe that sometimes a single supportive conversation can start something new within us."
       ],
       "cta": "Write to me",
-      "ctaLink": "#contact"
+      "ctaLink": "#contact",
+      "image": "conversation/01-toth-nikol-beszelgetes.webp",
+      "imageAlt": "Nikol Tóth during a supportive conversation"
     }
   },
   "process": {

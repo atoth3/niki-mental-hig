@@ -249,7 +249,9 @@
         "Hiszem, hogy néha már egy támogató beszélgetés is elindíthat bennünk valami újat."
       ],
       "cta": "Írj nekem",
-      "ctaLink": "#contact"
+      "ctaLink": "#contact",
+      "image": "conversation/01-toth-nikol-beszelgetes.webp",
+      "imageAlt": "Tóth Nikol segítő beszélgetés közben"
     }
   },
   "process": {
