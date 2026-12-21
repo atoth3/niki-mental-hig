@@ -8,8 +8,8 @@ Built with Astro + Tailwind, hosted on Cloudflare Workers, deployed automaticall
 | Item | Value |
 |---|---|
 | Owner / editor | Niki, technical help: Adam – based in Hungary |
-| Live site | https://niki-mental-hig.adam2toth.workers.dev/ (HU) · `/en/` (EN) – once Cloudflare is connected |
-| Custom domain | Not purchased yet. When added: Cloudflare dashboard → Workers & Pages → niki-mental-hig → Settings → Domains & Routes, then update `site` in `astro.config.mjs` |
+| Live site | https://leleklendulet.hu/ (HU) · `/en/` (EN). `www.leleklendulet.hu` → 301 to the bare domain (Cloudflare Redirect Rule "www -> apex"). Test address: https://niki-mental-hig.adam2toth.workers.dev/ |
+| Domain | `leleklendulet.hu` (registered Dec 2026). DNS on Cloudflare (zone `13425af4898a8c0725d1e1405d84b0b1`, name servers `amanda.ns.cloudflare.com`, `rayden.ns.cloudflare.com`). Connected to the Worker as custom domains (`leleklendulet.hu` + `www`) |
 | GitHub repo | https://github.com/atoth3/niki-mental-hig (private), default branch `main` |
 | Hosting | Cloudflare Workers (free plan), Worker name `niki-mental-hig` (must match `wrangler.jsonc`) |
 | Deploys | Cloudflare Workers Builds connected to GitHub. Push to `main` → production. Other branches → preview URL |
@@ -28,8 +28,8 @@ Built with Astro + Tailwind, hosted on Cloudflare Workers, deployed automaticall
 - [ ] Portrait photo (`portrait/`) and optional hero photo (`hero/`)
 - [ ] Phone / email / booking link / social links in `settings.json`
 - [ ] Brand colours and fonts (`src/styles/global.css` `@theme`) and favicon (`public/favicon.svg`)
-- [ ] Connect the repo in Cloudflare Workers Builds
-- [ ] Buy domain and connect it
+- [x] Connect the repo in Cloudflare Workers Builds
+- [x] Buy domain `leleklendulet.hu` and connect it
 
 ## Who edits this repo
 Niki and Adam update the site by asking Claude, usually in plain Hungarian.
