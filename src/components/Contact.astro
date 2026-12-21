@@ -1,27 +1,37 @@
 ---
-import { getContent, type Lang } from '../lib/content';
+import { Image } from 'astro:assets';
+import { getContent, imagesIn, type Lang } from '../lib/content';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { site, settings } = getContent(lang);
 const socials = [
   ['Instagram', settings.instagram], ['Facebook', settings.facebook], ['LinkedIn', settings.linkedin],
 ].filter(([, url]) => url);
+// Optional photo next to the text: first file in src/assets/images/contact/.
+const photo = imagesIn('contact')[0]?.src;
 ---
 <section id="contact" class="section bg-ink text-white">
-  <div class="container-x text-center">
-    <h2 class="h2 mx-auto max-w-2xl">{site.contact.title}</h2>
-    <p class="mx-auto mt-4 max-w-xl text-white/75">{site.contact.text}</p>
-    <div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+  <div class:list={['container-x', photo ? 'grid items-center gap-12 md:grid-cols-[2fr_3fr]' : 'text-center']}>
+    {photo && (
+      <div class="mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden rounded-[2.5rem] bg-white/10 md:max-w-sm">
+        <Image src={photo} alt={settings.name} widths={[400, 800]} sizes="(min-width: 768px) 24rem, 20rem" loading="lazy" class="h-full w-full object-cover object-top" />
+      </div>
+    )}
+    <div class:list={[photo && 'text-center md:text-left']}>
+    <h2 class:list={['h2 max-w-2xl', !photo && 'mx-auto']}>{site.contact.title}</h2>
+    <p class:list={['mt-4 max-w-xl text-white/75', photo ? 'mx-auto md:mx-0' : 'mx-auto']}>{site.contact.text}</p>
+    <div class:list={['mt-10 flex flex-col items-center gap-3 sm:flex-row', photo ? 'justify-center md:justify-start' : 'justify-center']}>
       {settings.bookingUrl && <a href={settings.bookingUrl} class="btn-primary text-base">{site.contact.book}</a>}
       {settings.phone && <a href={`tel:${settings.phone.replace(/\s/g, '')}`} class="btn-light text-base">{site.contact.call}: {settings.phone}</a>}
       {settings.email && <a href={`mailto:${settings.email}`} class="btn border border-white/30 text-base hover:border-white">{settings.email}</a>}
       {!settings.phone && !settings.email && !settings.bookingUrl && <p class="text-white/50">[TODO] phone / email</p>}
     </div>
     {socials.length > 0 && (
-      <div class="mt-8 flex justify-center gap-6 text-sm text-white/70">
+      <div class:list={['mt-8 flex gap-6 text-sm text-white/70', photo ? 'justify-center md:justify-start' : 'justify-center']}>
         {socials.map(([label, url]) => <a href={url} class="hover:text-white" rel="noopener">{label}</a>)}
       </div>
     )}
+    </div>
   </div>
 </section>
 <footer class="bg-ink pb-10 text-sm text-white/50">

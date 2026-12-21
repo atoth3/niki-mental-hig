@@ -1,20 +1,32 @@
 ---
-import { getContent, type Lang } from '../lib/content';
+import { Image } from 'astro:assets';
+import { getContent, imagesIn, type Lang } from '../lib/content';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const { site } = getContent(lang);
+// Optional photo on the left: first file in src/assets/images/process/. Without one, the steps fill the width.
+const photo = imagesIn('process')[0]?.src;
 ---
 <section id="process" class="section">
-  <div class="container-x">
-    <h2 class="h2">{site.process.title}</h2>
-    <ol class="mt-12 grid gap-8 md:grid-cols-3">
-      {site.process.steps.map((s, i) => (
-        <li>
-          <div class="grid h-12 w-12 place-items-center rounded-full bg-accent font-display text-xl text-white">{i + 1}</div>
-          <h3 class="mt-5 font-display text-xl font-medium">{s.title}</h3>
-          <p class="mt-2 text-muted">{s.text}</p>
-        </li>
-      ))}
-    </ol>
+  <div class:list={['container-x', photo && 'grid items-center gap-12 md:grid-cols-[2fr_3fr]']}>
+    {photo && (
+      <div class="mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-[2.5rem] bg-cream-200">
+        <Image src={photo} alt={site.about.name} widths={[400, 800]} sizes="(min-width: 768px) 24rem, 100vw" loading="lazy" class="h-full w-full object-cover object-top" />
+      </div>
+    )}
+    <div>
+      <h2 class="h2">{site.process.title}</h2>
+      <ol class:list={['mt-12 grid gap-8', !photo && 'md:grid-cols-3']}>
+        {site.process.steps.map((s, i) => (
+          <li class:list={[photo && 'flex gap-5']}>
+            <div class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-accent font-display text-xl text-white">{i + 1}</div>
+            <div>
+              <h3 class:list={['font-display text-xl font-medium', photo ? 'mt-2' : 'mt-5']}>{s.title}</h3>
+              <p class="mt-2 text-muted">{s.text}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
   </div>
 </section>
